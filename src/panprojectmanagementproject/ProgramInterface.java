@@ -29,36 +29,188 @@ public class ProgramInterface extends javax.swing.JFrame {
     private void initComponents() {
 
         jPanel1 = new javax.swing.JPanel();
-        jLabel1 = new javax.swing.JLabel();
-        jLabel2 = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        slideTxtArea = new javax.swing.JTextArea();
+        programTitleTxt = new javax.swing.JLabel();
+        slideTxt = new javax.swing.JLabel();
+        slidePrevBtn = new javax.swing.JButton();
+        slideNextBtn = new javax.swing.JButton();
+        UserStatsTxt = new javax.swing.JLabel();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        quizResultsTxtArea = new javax.swing.JTextArea();
+        usernameTxt = new javax.swing.JLabel();
+        usernameTxtField = new javax.swing.JTextField();
+        averageTxt = new javax.swing.JLabel();
+        averageTxtField = new javax.swing.JTextField();
+        highestMarkTxt = new javax.swing.JLabel();
+        highestMarkTxtField = new javax.swing.JTextField();
+        lowestMarkTxt = new javax.swing.JLabel();
+        lowestMarkTxtField = new javax.swing.JTextField();
+        quizResultsTxt = new javax.swing.JLabel();
+        quizPrevBtn = new javax.swing.JButton();
+        quizNextBtn = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
         jPanel1.setBackground(new java.awt.Color(204, 204, 255));
 
-        jLabel1.setText("Project Managing a Project");
+        slideTxtArea.setColumns(20);
+        slideTxtArea.setRows(5);
+        jScrollPane1.setViewportView(slideTxtArea);
 
-        jLabel2.setText("hey");
+        programTitleTxt.setFont(new java.awt.Font("Segoe UI", 1, 36)); // NOI18N
+        programTitleTxt.setText("Unit 6 Study Guide");
+
+        slideTxt.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        slideTxt.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        slideTxt.setText("Slide 1:");
+
+        slidePrevBtn.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        slidePrevBtn.setText("Previous");
+        slidePrevBtn.setToolTipText("");
+
+        slideNextBtn.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        slideNextBtn.setText("Next");
+        slideNextBtn.setToolTipText("");
+
+        UserStatsTxt.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        UserStatsTxt.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        UserStatsTxt.setText("User Statistics:");
+
+        quizResultsTxtArea.setColumns(20);
+        quizResultsTxtArea.setRows(5);
+        jScrollPane2.setViewportView(quizResultsTxtArea);
+
+        usernameTxt.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        usernameTxt.setText("User's Name:");
+
+        usernameTxtField.setEditable(false);
+
+        averageTxt.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        averageTxt.setText("Average:");
+
+        averageTxtField.setEditable(false);
+
+        highestMarkTxt.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        highestMarkTxt.setText("Highest Mark:");
+
+        highestMarkTxtField.setEditable(false);
+
+        lowestMarkTxt.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        lowestMarkTxt.setText("Lowest Mark:");
+
+        lowestMarkTxtField.setEditable(false);
+
+        quizResultsTxt.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        quizResultsTxt.setText("Quiz 1 Results:");
+
+        quizPrevBtn.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        quizPrevBtn.setText("Previous");
+        quizPrevBtn.setToolTipText("");
+
+        quizNextBtn.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        quizNextBtn.setText("Next");
+        quizNextBtn.setToolTipText("");
+        quizNextBtn.setActionCommand("Next");
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
         jPanel1Layout.setHorizontalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel1Layout.createSequentialGroup()
-                .addGap(455, 455, 455)
+                .addGap(24, 24, 24)
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                    .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 536, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addComponent(slidePrevBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 261, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(slideNextBtn, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(10, 10, 10)
+                        .addComponent(slideTxt)))
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jLabel2)
-                    .addComponent(jLabel1))
-                .addContainerGap(402, Short.MAX_VALUE))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(UserStatsTxt)
+                        .addGap(184, 184, 184))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(44, 44, 44)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(jScrollPane2)
+                            .addGroup(jPanel1Layout.createSequentialGroup()
+                                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addGroup(jPanel1Layout.createSequentialGroup()
+                                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                            .addGroup(jPanel1Layout.createSequentialGroup()
+                                                .addComponent(usernameTxt)
+                                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                                .addComponent(usernameTxtField, javax.swing.GroupLayout.PREFERRED_SIZE, 112, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                            .addGroup(jPanel1Layout.createSequentialGroup()
+                                                .addComponent(averageTxt)
+                                                .addGap(33, 33, 33)
+                                                .addComponent(averageTxtField, javax.swing.GroupLayout.PREFERRED_SIZE, 112, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
+                                                .addComponent(lowestMarkTxt)
+                                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED))
+                                            .addGroup(jPanel1Layout.createSequentialGroup()
+                                                .addComponent(highestMarkTxt)
+                                                .addGap(8, 8, 8)))
+                                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                                            .addComponent(highestMarkTxtField, javax.swing.GroupLayout.DEFAULT_SIZE, 110, Short.MAX_VALUE)
+                                            .addComponent(lowestMarkTxtField)))
+                                    .addGroup(jPanel1Layout.createSequentialGroup()
+                                        .addComponent(quizResultsTxt)
+                                        .addGap(26, 26, 26)
+                                        .addComponent(quizPrevBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 135, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                        .addComponent(quizNextBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 135, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                                .addGap(2, 2, 2)))
+                        .addGap(0, 47, Short.MAX_VALUE))))
+            .addGroup(jPanel1Layout.createSequentialGroup()
+                .addGap(341, 341, 341)
+                .addComponent(programTitleTxt)
+                .addGap(0, 0, Short.MAX_VALUE))
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel1Layout.createSequentialGroup()
-                .addGap(41, 41, 41)
-                .addComponent(jLabel1)
-                .addGap(49, 49, 49)
-                .addComponent(jLabel2)
-                .addContainerGap(528, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
+                .addContainerGap(13, Short.MAX_VALUE)
+                .addComponent(programTitleTxt)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(slideTxt)
+                    .addComponent(UserStatsTxt))
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 488, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(15, 15, 15)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(usernameTxt)
+                            .addComponent(usernameTxtField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(highestMarkTxt)
+                            .addComponent(highestMarkTxtField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(averageTxt)
+                            .addComponent(averageTxtField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lowestMarkTxt)
+                            .addComponent(lowestMarkTxtField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(15, 15, 15)
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(quizResultsTxt)
+                            .addComponent(quizPrevBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 21, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(quizNextBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 21, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 396, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(slidePrevBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(slideNextBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap())
         );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
@@ -101,8 +253,26 @@ public class ProgramInterface extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JLabel jLabel1;
-    private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel UserStatsTxt;
+    private javax.swing.JLabel averageTxt;
+    private javax.swing.JTextField averageTxtField;
+    private javax.swing.JLabel highestMarkTxt;
+    private javax.swing.JTextField highestMarkTxtField;
     private javax.swing.JPanel jPanel1;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JScrollPane jScrollPane2;
+    private javax.swing.JLabel lowestMarkTxt;
+    private javax.swing.JTextField lowestMarkTxtField;
+    private javax.swing.JLabel programTitleTxt;
+    private javax.swing.JButton quizNextBtn;
+    private javax.swing.JButton quizPrevBtn;
+    private javax.swing.JLabel quizResultsTxt;
+    private javax.swing.JTextArea quizResultsTxtArea;
+    private javax.swing.JButton slideNextBtn;
+    private javax.swing.JButton slidePrevBtn;
+    private javax.swing.JLabel slideTxt;
+    private javax.swing.JTextArea slideTxtArea;
+    private javax.swing.JLabel usernameTxt;
+    private javax.swing.JTextField usernameTxtField;
     // End of variables declaration//GEN-END:variables
 }
