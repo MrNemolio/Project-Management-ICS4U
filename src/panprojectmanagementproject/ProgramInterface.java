@@ -35,7 +35,7 @@ public class ProgramInterface extends javax.swing.JFrame {
         quizResultsTxt = new javax.swing.JLabel();
         quizPrevBtn = new javax.swing.JButton();
         quizNextBtn = new javax.swing.JButton();
-        slideNextBtn1 = new javax.swing.JButton();
+        takeQuizBtn = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -71,8 +71,6 @@ public class ProgramInterface extends javax.swing.JFrame {
         usernameTxt.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         usernameTxt.setText("User's Name:");
 
-        usernameTxtField.setEditable(false);
-
         averageTxt.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         averageTxt.setText("Average:");
 
@@ -100,10 +98,9 @@ public class ProgramInterface extends javax.swing.JFrame {
         quizNextBtn.setToolTipText("");
         quizNextBtn.setActionCommand("Next");
 
-        slideNextBtn1.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
-        slideNextBtn1.setText("Take Quiz");
-        slideNextBtn1.setToolTipText("");
-        slideNextBtn1.setEnabled(false);
+        takeQuizBtn.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        takeQuizBtn.setText("Take Quiz");
+        takeQuizBtn.setToolTipText("");
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -128,7 +125,7 @@ public class ProgramInterface extends javax.swing.JFrame {
                     .addGroup(jPanel1Layout.createSequentialGroup()
                         .addGap(44, 44, 44)
                         .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                            .addComponent(slideNextBtn1, javax.swing.GroupLayout.DEFAULT_SIZE, 410, Short.MAX_VALUE)
+                            .addComponent(takeQuizBtn, javax.swing.GroupLayout.DEFAULT_SIZE, 410, Short.MAX_VALUE)
                             .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                                 .addComponent(jScrollPane2)
                                 .addGroup(jPanel1Layout.createSequentialGroup()
@@ -204,7 +201,7 @@ public class ProgramInterface extends javax.swing.JFrame {
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(slidePrevBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(slideNextBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(slideNextBtn1, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(takeQuizBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addContainerGap())
         );
 
@@ -261,10 +258,10 @@ public class ProgramInterface extends javax.swing.JFrame {
     private javax.swing.JLabel quizResultsTxt;
     private javax.swing.JTextArea quizResultsTxtArea;
     private javax.swing.JButton slideNextBtn;
-    private javax.swing.JButton slideNextBtn1;
     private javax.swing.JButton slidePrevBtn;
     private javax.swing.JLabel slideTxt;
     private javax.swing.JTextArea slideTxtArea;
+    private javax.swing.JButton takeQuizBtn;
     private javax.swing.JLabel usernameTxt;
     private javax.swing.JTextField usernameTxtField;
     // End of variables declaration//GEN-END:variables
