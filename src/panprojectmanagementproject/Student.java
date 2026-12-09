@@ -15,7 +15,7 @@ Student class
 public class Student {
     //attributes
     private String name;
-    private ArrayList<Quiz> Quizzes;
+    private ArrayList<Quiz> quizzes;
     private double averageScore;
     private int lessonsCompleted;
     
@@ -23,6 +23,9 @@ public class Student {
     //constructor
     public Student(String name) {
         this.name = name;
+        lessonsCompleted = 0;
+        averageScore = 0;
+        quizzes = null;
     }
     
     
@@ -34,7 +37,7 @@ public class Student {
     }
 
     public Quiz getQuiz(int i) {
-        return Quizzes.get(i);
+        return quizzes.get(i);
     }
 
     public double getAverageScore() {
@@ -50,7 +53,7 @@ public class Student {
     }
 
     public void addQuiz(Quiz q) {
-        this.Quizzes.add(q);
+        this.quizzes.add(q);
     }
 
     public void setAverageScore(double averageScore) {

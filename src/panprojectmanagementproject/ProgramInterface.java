@@ -1,17 +1,31 @@
 
 package panprojectmanagementproject;
 
+import javax.swing.JOptionPane;
+
 public class ProgramInterface extends javax.swing.JFrame {
     
     //for quiz window
     private QuizWindow otherWindow;
+    String lessons[];
+    int currentSlide;
+    Student s;
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(ProgramInterface.class.getName());
 
     public ProgramInterface() {
         initComponents();
+        initStudent();
     }
-
+    public void initLessons(){
+        lessons = new String[5];
+        lessons[0] = "";
+        lessons[1] = "";
+    }
+    public void initStudent(){
+        String name = JOptionPane.showInputDialog("What is your name?");
+        s = new Student(name);
+    }
     
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
@@ -73,6 +87,8 @@ public class ProgramInterface extends javax.swing.JFrame {
 
         usernameTxt.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         usernameTxt.setText("User's Name:");
+
+        usernameTxtField.setEditable(false);
 
         averageTxt.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         averageTxt.setText("Average:");
