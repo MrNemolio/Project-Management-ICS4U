@@ -222,7 +222,17 @@ public class ProgramInterface extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void takeQuizBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_takeQuizBtnActionPerformed
-        // TODO add your handling code here:
+        // check if second window has been created
+        if(otherWindow == null) {
+            otherWindow = new QuizWindow(this);
+        }
+        //set the other window to be visible
+        otherWindow.setVisible(true);
+        //hide this widnmow
+        this.setVisible(false);
+        
+        
+        
         
     }//GEN-LAST:event_takeQuizBtnActionPerformed
 
