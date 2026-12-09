@@ -8,14 +8,17 @@ public class ProgramInterface extends javax.swing.JFrame {
     //for quiz window
     private QuizWindow otherWindow;
     String lessons[];
-    int currentSlide;
+    int currentLesson;
     Student s;
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(ProgramInterface.class.getName());
 
     public ProgramInterface() {
         initComponents();
+        currentLesson = 0;
         initStudent();
+        initLessons();
+        changeLesson();
     }
     public void initLessons(){
         lessons = new String[5];
@@ -27,15 +30,18 @@ public class ProgramInterface extends javax.swing.JFrame {
         s = new Student(name);
     }
     
+    public void changeLesson(){
+        lessonTxtArea.setText(lessons[currentLesson]);
+    }
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
         jPanel1 = new javax.swing.JPanel();
         jScrollPane1 = new javax.swing.JScrollPane();
-        slideTxtArea = new javax.swing.JTextArea();
+        lessonTxtArea = new javax.swing.JTextArea();
         programTitleTxt = new javax.swing.JLabel();
-        slideTxt = new javax.swing.JLabel();
+        lessonTxt = new javax.swing.JLabel();
         slidePrevBtn = new javax.swing.JButton();
         slideNextBtn = new javax.swing.JButton();
         UserStatsTxt = new javax.swing.JLabel();
@@ -58,24 +64,26 @@ public class ProgramInterface extends javax.swing.JFrame {
 
         jPanel1.setBackground(new java.awt.Color(204, 204, 255));
 
-        slideTxtArea.setColumns(20);
-        slideTxtArea.setRows(5);
-        jScrollPane1.setViewportView(slideTxtArea);
+        lessonTxtArea.setColumns(20);
+        lessonTxtArea.setRows(5);
+        jScrollPane1.setViewportView(lessonTxtArea);
 
         programTitleTxt.setFont(new java.awt.Font("Segoe UI", 1, 36)); // NOI18N
         programTitleTxt.setText("Unit 6 Study Guide");
 
-        slideTxt.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
-        slideTxt.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        slideTxt.setText("Slide 1:");
+        lessonTxt.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        lessonTxt.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        lessonTxt.setText("Lesson 1:");
 
         slidePrevBtn.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         slidePrevBtn.setText("Previous");
         slidePrevBtn.setToolTipText("");
+        slidePrevBtn.addActionListener(this::slidePrevBtnActionPerformed);
 
         slideNextBtn.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         slideNextBtn.setText("Next");
         slideNextBtn.setToolTipText("");
+        slideNextBtn.addActionListener(this::slideNextBtnActionPerformed);
 
         UserStatsTxt.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         UserStatsTxt.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
@@ -135,7 +143,7 @@ public class ProgramInterface extends javax.swing.JFrame {
                         .addComponent(slideNextBtn, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                     .addGroup(jPanel1Layout.createSequentialGroup()
                         .addGap(10, 10, 10)
-                        .addComponent(slideTxt)))
+                        .addComponent(lessonTxt)))
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
@@ -189,7 +197,7 @@ public class ProgramInterface extends javax.swing.JFrame {
                 .addComponent(programTitleTxt)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(slideTxt)
+                    .addComponent(lessonTxt)
                     .addComponent(UserStatsTxt))
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
                     .addGroup(jPanel1Layout.createSequentialGroup()
@@ -252,6 +260,20 @@ public class ProgramInterface extends javax.swing.JFrame {
         
     }//GEN-LAST:event_takeQuizBtnActionPerformed
 
+    private void slideNextBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_slideNextBtnActionPerformed
+        if(currentLesson < 4){
+            currentLesson += 1;
+        }
+        changeLesson();
+    }//GEN-LAST:event_slideNextBtnActionPerformed
+
+    private void slidePrevBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_slidePrevBtnActionPerformed
+        if(currentLesson > 0){
+            currentLesson -= 1;
+        }
+        changeLesson();
+    }//GEN-LAST:event_slidePrevBtnActionPerformed
+
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */
         //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
@@ -283,6 +305,8 @@ public class ProgramInterface extends javax.swing.JFrame {
     private javax.swing.JPanel jPanel1;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
+    private javax.swing.JLabel lessonTxt;
+    private javax.swing.JTextArea lessonTxtArea;
     private javax.swing.JLabel lowestMarkTxt;
     private javax.swing.JTextField lowestMarkTxtField;
     private javax.swing.JLabel programTitleTxt;
@@ -292,8 +316,6 @@ public class ProgramInterface extends javax.swing.JFrame {
     private javax.swing.JTextArea quizResultsTxtArea;
     private javax.swing.JButton slideNextBtn;
     private javax.swing.JButton slidePrevBtn;
-    private javax.swing.JLabel slideTxt;
-    private javax.swing.JTextArea slideTxtArea;
     private javax.swing.JButton takeQuizBtn;
     private javax.swing.JLabel usernameTxt;
     private javax.swing.JTextField usernameTxtField;
