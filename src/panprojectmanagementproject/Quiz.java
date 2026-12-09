@@ -20,9 +20,10 @@ public class Quiz {
     //private attributes
     private static String question[];
     private String answer[];
-    private String userAnswer;
+    private String userAnswer[];
     private int correctAnswers;
     private int incorrectAnswers;
+    private double percentScore;
     
     //constructor
     /**
@@ -32,6 +33,7 @@ public class Quiz {
     public Quiz() {
         this.correctAnswers = 0;
         this.incorrectAnswers = 0;
+        this.percentScore = 0;
     }
 
     
@@ -41,8 +43,8 @@ public class Quiz {
         return answer;
     }
 
-    public String getUserAnswer() {
-        return userAnswer;
+    public String getUserAnswer(int i) {
+        return userAnswer[i];
     }
 
     public int getCorrectAnswers() {
@@ -71,8 +73,8 @@ public class Quiz {
         this.answer = answer;
     }
 
-    public void setUserAnswer(String userAnswer) {
-        this.userAnswer = userAnswer;
+    public void setUserAnswer(String userAnswer, int i) {
+        this.userAnswer[i] = userAnswer;
     }
 
     public void setCorrectAnswers(int correctAnswers) {
@@ -89,7 +91,9 @@ public class Quiz {
        newQuiz.setAnswer(answer);
        newQuiz.setCorrectAnswers(correctAnswers);
        newQuiz.setIncorrectAnswers(incorrectAnswers);
-       newQuiz.setUserAnswer(userAnswer);
+       for (int i = 0; i < question.length; i++) {
+           newQuiz.setUserAnswer(getUserAnswer(i), i);
+       }
        return newQuiz;
    }
     

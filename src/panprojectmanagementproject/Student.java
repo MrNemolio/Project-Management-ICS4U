@@ -21,9 +21,7 @@ public class Student {
         averageScore = 0;
         quizzes = null;
     }
-    
-    
-    
+
     //behaviours
 
     public String getName() {
@@ -35,6 +33,7 @@ public class Student {
     }
 
     public double getAverageScore() {
+        
         return averageScore;
     }
 
@@ -49,4 +48,5 @@ public class Student {
     public void setAverageScore(double averageScore) {
         this.averageScore = averageScore;
     }
+    
 }
