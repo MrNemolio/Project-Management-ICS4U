@@ -1,7 +1,4 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package panprojectmanagementproject;
 import java.util.ArrayList;
 /*
@@ -16,14 +13,11 @@ public class Student {
     //attributes
     private String name;
     private ArrayList<Quiz> quizzes;
-    private double averageScore;
-    private int lessonsCompleted;
-    
+    private double averageScore;    
     
     //constructor
     public Student(String name) {
         this.name = name;
-        lessonsCompleted = 0;
         averageScore = 0;
         quizzes = null;
     }
@@ -44,10 +38,6 @@ public class Student {
         return averageScore;
     }
 
-    public int getLessonsCompleted() {
-        return lessonsCompleted;
-    }
-
     public void setName(String name) {
         this.name = name;
     }
@@ -59,12 +49,4 @@ public class Student {
     public void setAverageScore(double averageScore) {
         this.averageScore = averageScore;
     }
-
-    public void addLessonsCompleted(int lessonsCompleted) {
-        this.lessonsCompleted = lessonsCompleted;
-    }
-    
-    
-    
-    
 }
